@@ -1,0 +1,70 @@
+# Env files (contains sensitive API keys)
+.env
+.env.sample.local
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.venv
+venv/
+ENV/
+env/
+bin/
+include/
+lib/
+share/
+
+# Local state & large generated files
+Ex2-AIAssistant/gemini_state.json
+Ex2-AIAssistant/openai_state.json
+Ex2-AIAssistant/combined_knowledge_base.json
+Ex2-AIAssistant/combined_knowledge_base.txt
+
+# Local prompt/assignment notes
+PROJECT_INFO.txt
+
+# Logs
+*.log
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
+Thumbs.db

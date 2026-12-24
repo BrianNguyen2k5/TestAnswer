@@ -1,0 +1,16 @@
+node_modules/
+.venv/
+venv/
+env/
+.git/
+.github/
+.env
+.env.*
+Ex2-AIAssistant/.env
+Ex2-AIAssistant/.env.*
+Ex2-AIAssistant/combined_knowledge_base.json
+Ex2-AIAssistant/gemini_state.json
+PROJECT_INFO.txt
+__pycache__/
+*.py[cod]
+*.log
