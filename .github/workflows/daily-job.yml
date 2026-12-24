@@ -2,8 +2,7 @@ name: OptiBot Daily Scraper & Sync
 
 on:
   schedule:
-    # Runs at 00:00 UTC every day (approx 07:00 AM VN time)
-    - cron: '0 0 * * *'
+    - cron: "0 0 * * *"
   workflow_dispatch: # Allows manual execution from GitHub interface
 
 permissions:
@@ -19,7 +18,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: "22"
 
       - name: Install Node.js dependencies
         run: npm ci --omit=dev
@@ -27,7 +26,7 @@ jobs:
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: "3.12"
 
       - name: Install Python dependencies
         run: pip install -r Ex2-AIAssistant/requirements.txt

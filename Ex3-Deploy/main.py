@@ -72,6 +72,10 @@ def run_uploader():
         print(f"[Error] Uploader exited with code {result.returncode}")
         sys.exit(result.returncode)
 
+# ID mới chưa có ở bản cũ                  -> added
+# ID có ở cả 2 nhưng khác updated_at       -> updated
+# ID giống nhau                            -> skipped
+# ID có ở bản cũ nhưng biến mất ở bản mới  -> deleted
 def compute_delta(old_articles: dict, new_articles: dict) -> dict:
     """Compare old and new manifest articles and return delta counts."""
     added_count = 0
