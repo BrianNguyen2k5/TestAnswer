@@ -19,14 +19,14 @@ pip install -r Ex2-AIAssistant/requirements.txt
 cp Ex2-AIAssistant/.env.sample .env   # set GEMINI_API_KEY (or API_KEY)
 ```
 
-1. **Scrape articles (406 Markdown files in `Ex1-DataCrawling/data/`):**
+1. **Scrape articles (399 Markdown files in `Ex1-DataCrawling/data/`):**
    ```bash
    node Ex1-DataCrawling/Ex1-DataPulling.js
    ```
 2. **Upload via API & test assistant:**
    ```bash
    python Ex2-AIAssistant/uploader_gemini.py
-   python Ex2-AIAssistant/test_gemini.py         # File Search Store RAG (billing; GEMINI_MODEL configurable)
+   python Ex2-AIAssistant/test_gemini.py         # File Search Store RAG (GEMINI_MODEL configurable; default gemini-3.5-flash-lite)
    python Ex2-AIAssistant/test_gemini_free.py    # Free-tier Files API workaround
    ```
 3. **Run daily delta sync job:**
@@ -45,11 +45,11 @@ docker run --rm -e API_KEY=your_gemini_api_key_here optibot-daily-job
 
 ## Daily Job Logs & Chunking Strategy
 
-- **Daily Job Logs / Artifact:** _Add your new GitHub Actions runs URL here after pushing (e.g. `https://github.com/<user>/<repo>/actions`)._ Each run uploads `daily-job.log` as an artifact, caches `gemini_state.json`, and commits `Ex1-DataCrawling/data/` only when articles change.
-- **Chunking Strategy:** All 406 articles are consolidated in deterministic ID order into one JSON file (`2.11 MB`, 406 article-level semantic chunks) after stripping inline Base64 images (reducing the largest article from ~131 KB to ~8.7 KB). Change detection uses SHA-256 content hashing. See [`Ex2-AIAssistant/CHUNKING_STRATEGY.md`](Ex2-AIAssistant/CHUNKING_STRATEGY.md).
+- **Daily Job Logs / Artifact:** [GitHub Actions Runs](https://github.com/BrianNguyen2k5/TestAnswer/actions) — each run uploads `daily-job.log` as an artifact, caches `gemini_state.json`, and commits `Ex1-DataCrawling/data/` only when articles change.
+- **Chunking Strategy:** All 399 articles are consolidated in deterministic ID order into one JSON file (`2.88 MB`, 399 article-level semantic units) after stripping inline Base64 images, then indexed using Gemini File Search Store's managed chunking. Change detection uses SHA-256 content hashing. See [`Ex2-AIAssistant/CHUNKING_STRATEGY.md`](Ex2-AIAssistant/CHUNKING_STRATEGY.md).
 
 ## Assistant Response Screenshot
 
-Sample query: *"How do I add a YouTube video?"* (captured via `test_gemini_free.py` due to free-tier File Search billing limits; uses the verbatim OptiBot system prompt and cites `Article URL:`):
+Sample query: *"How do I add a YouTube video?"* (captured via `test_gemini.py` querying the Gemini File Search Store with the verbatim OptiBot system prompt and citing `Article URL:`):
 
-![Assistant Response Verification](AssistantResponse.png)
+![Assistant Response Verification](response.png)
