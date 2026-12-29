@@ -4,7 +4,7 @@ title: "Move Screens or Devices from One Account to Another"
 url: https://support.optisigns.com/hc/en-us/articles/27458261258387-Move-Screens-or-Devices-from-One-Account-to-Another
 category: "Troubleshooting"
 section: "Screens Management"
-updated_at: 2026-11-25T17:26:29Z
+updated_at: 2026-12-28T17:09:47Z
 ---
 
 # Move Screens or Devices from One Account to Another
@@ -23,6 +23,10 @@ updated_at: 2026-11-25T17:26:29Z
     *   [Using OptiSigns Player (With Device Access)](#Player)
     *   [Using OptiSigns Web Portal (Remote Access)](#Portal)
 *   [Step 2: Pair the Screen to New Account](#Step2)
+
+| **IMPORTANT** |
+| --- |
+| For security, a screen can only be paired again to the last account it was in. Before you pair it to a different account, contact our support team and ask them to release it. Tell them the pairing code and which account the screen is moving to. |
 
 To move screens, devices from one account to another account, you will need to:
 

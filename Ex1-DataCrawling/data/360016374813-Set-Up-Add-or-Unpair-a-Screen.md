@@ -4,7 +4,7 @@ title: "Set Up, Add, or Unpair a Screen"
 url: https://support.optisigns.com/hc/en-us/articles/360016374813-Set-Up-Add-or-Unpair-a-Screen
 category: "How-to / FAQs"
 section: "How To Use Apps"
-updated_at: 2026-11-25T18:01:47Z
+updated_at: 2026-12-28T17:46:46Z
 ---
 
 # Set Up, Add, or Unpair a Screen
@@ -57,7 +57,7 @@ The app then shows a pairing code:
 
 ## Pair the Screen with Your Account
 
-On your computer, go to [app.optisigns.com](https://app.optisigns.com/) and sign in. You can also sign in with Google, Microsoft or Facebook, or with your company's SSO.
+On your computer, go to [app.optisigns.com](https://app.optisigns.com/) and sign in. You can also sign in with Google, Microsoft or Facebook, or with your company's SSO. If you can't sign in, see [Forgot Your Password or Didn't Get the Reset Email](https://support.optisigns.com/hc/en-us/articles/59039625496211).
 
 ![OptiSigns Log in to your account page with Google, Microsoft, Facebook and SSO buttons above the email and password fields](https://support.optisigns.com/hc/article_attachments/57144348259219)
 
@@ -129,7 +129,7 @@ Open the OptiSigns app's side menu on the device, select **Rotation**, and choos
 
 ## Unpair a Screen
 
-Unpair a screen when you no longer use it, or to move it to a different account. You can do this from the portal or from the device.
+Unpair a screen when you no longer use it, or to move it to a different account. You can do this from the portal or from the device. To move it to a different account, you'll also need our support team to release it.
 
 ### Unpair from the Portal
 
@@ -164,6 +164,20 @@ Check the code on your screen and type it exactly, matching upper and lower case
 #### Add Screen is greyed out
 
 Your plan's screen limit has been reached, or your role can't add screens. Hover over the button to see why. To add more screens, upgrade your plan or ask your account Owner or an Admin.
+
+#### "You have reached the maximum number of screens for your account"
+
+All of your plan's screens are paired or reserved for a team. Remove a screen you no longer use, lower the limit of a team that isn't using all of its screens, or add screens to your plan. See [Billing: Changing Plans or Screen Counts](https://support.optisigns.com/hc/en-us/articles/1500000493782).
+
+#### "You have reached the maximum number of screens for your team"
+
+Your team has used all the screens it was given, or the account has none left. Ask your account Owner or an Admin to check. They can raise a team's limit in **Account Members**: click the three-dot menu on the team, select **Update Team** and change **Number of screens limit**. If the account has no screens left, add more to your plan first.
+
+#### "This device is already paired"
+
+This screen was last paired to a different OptiSigns account. Contact our support team to move it to your account.
+
+If the screen is already in your account but in the wrong team, [move it to the right one](https://support.optisigns.com/hc/en-us/articles/1500003161182).
 
 #### "Free Plan does not support" this device type
 

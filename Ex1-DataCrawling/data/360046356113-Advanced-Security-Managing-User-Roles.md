@@ -4,7 +4,7 @@ title: "Advanced Security: Managing User Roles"
 url: https://support.optisigns.com/hc/en-us/articles/360046356113-Advanced-Security-Managing-User-Roles
 category: "Accounts & Security"
 section: "Security & Teams"
-updated_at: 2026-12-18T17:07:20Z
+updated_at: 2026-12-28T17:02:25Z
 ---
 
 # Advanced Security: Managing User Roles
@@ -166,6 +166,16 @@ If you want to manage all accounts at once, hit **Show All Members**.
 ![mceclip23.jpg](https://support.optisigns.com/hc/article_attachments/38720768973843)
 
 Now these members can be removed from this Team, and have their user permissions changed.
+
+### Reset a User's Password
+
+In **Account Members**, find the user and click the **Reset password** icon (an open padlock) in their row.
+
+Leave **Automatically generate a password** on, or turn it off to type one yourself. Leave **Ask for a password change at the next sign-in** on if you want the user to choose their own. Then click **Reset Password**.
+
+You can now copy the new password, or enter an address under **Send login credentials to** and click **Send Email**.
+
+The icon isn't shown for the account Owner, for yourself, or when your account enforces SSO. Only the Owner or a Super Admin can reset a Super Admin's password. If the user would rather reset it themselves, send them [Forgot Your Password or Didn't Get the Reset Email](https://support.optisigns.com/hc/en-us/articles/59039625496211).
 
 * * *
 

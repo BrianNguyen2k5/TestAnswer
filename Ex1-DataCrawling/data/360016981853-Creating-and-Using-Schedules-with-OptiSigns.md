@@ -4,7 +4,7 @@ title: "Creating and Using Schedules with OptiSigns"
 url: https://support.optisigns.com/hc/en-us/articles/360016981853-Creating-and-Using-Schedules-with-OptiSigns
 category: "Create & Manage Contents"
 section: "Schedule"
-updated_at: 2026-12-04T22:27:29Z
+updated_at: 2026-12-28T17:46:48Z
 ---
 
 # Creating and Using Schedules with OptiSigns

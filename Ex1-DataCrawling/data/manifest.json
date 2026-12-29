@@ -7,7 +7,7 @@
       "category_name": "Welcome to OptiSigns",
       "section_id": 26398357451923,
       "section_name": "Getting Started",
-      "updated_at": "2026-12-07T18:21:48Z",
+      "updated_at": "2026-12-28T17:11:07Z",
       "file_name": "35626165056787-How-to-Contact-OptiSigns-Support.md"
     },
     "25607930101907": {
@@ -27,7 +27,7 @@
       "category_name": "Welcome to OptiSigns",
       "section_id": 26398357451923,
       "section_name": "Getting Started",
-      "updated_at": "2026-12-08T23:06:48Z",
+      "updated_at": "2026-12-28T17:02:22Z",
       "file_name": "18823504383891-OptiSigns-Getting-Started-Guide.md"
     },
     "1500011891542": {
@@ -87,7 +87,7 @@
       "category_name": "Setup Screens",
       "section_id": 26318650413843,
       "section_name": "More ways to run OptiSigns Players",
-      "updated_at": "2026-11-25T17:47:47Z",
+      "updated_at": "2026-12-28T22:04:49Z",
       "file_name": "53497007807251-Device-Management-and-Mass-Provisioning.md"
     },
     "360021856013": {
@@ -257,7 +257,7 @@
       "category_name": "Setup Screens",
       "section_id": 26726383037715,
       "section_name": "Use OptiSigns Players",
-      "updated_at": "2026-12-08T23:31:51Z",
+      "updated_at": "2026-12-28T22:09:03Z",
       "file_name": "35577511423635-OptiSigns-Pro-Player-Advanced-Features.md"
     },
     "46299245284243": {
@@ -327,7 +327,7 @@
       "category_name": "Create & Manage Contents",
       "section_id": 26324698105235,
       "section_name": "Schedule",
-      "updated_at": "2026-12-04T22:27:29Z",
+      "updated_at": "2026-12-28T17:46:48Z",
       "file_name": "360016981853-Creating-and-Using-Schedules-with-OptiSigns.md"
     },
     "360040943374": {
@@ -557,7 +557,7 @@
       "category_name": "Apps & Integrations",
       "section_id": 26324441989651,
       "section_name": "Others",
-      "updated_at": "2026-11-25T17:12:48Z",
+      "updated_at": "2026-12-28T18:19:10Z",
       "file_name": "55447693635731-How-to-Display-Grafana-Dashboards-on-OptiSigns.md"
     },
     "57688527779219": {
@@ -887,7 +887,7 @@
       "category_name": "Apps & Integrations",
       "section_id": 26324330971411,
       "section_name": "Collaboration & Productivity Apps",
-      "updated_at": "2026-12-01T04:08:56Z",
+      "updated_at": "2026-12-28T18:18:48Z",
       "file_name": "56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns.md"
     },
     "57946980891027": {
@@ -1537,7 +1537,7 @@
       "category_name": "Apps & Integrations",
       "section_id": 26324023523603,
       "section_name": "Microsoft Apps",
-      "updated_at": "2026-11-25T18:09:41Z",
+      "updated_at": "2026-12-28T18:19:51Z",
       "file_name": "360024859713-How-to-Display-Microsoft-Power-BI-Dashboards-Reports-with-OptiSigns.md"
     },
     "360036250853": {
@@ -2687,7 +2687,7 @@
       "category_name": "Troubleshooting",
       "section_id": 26319495746195,
       "section_name": "OptiSigns Players",
-      "updated_at": "2026-12-04T20:40:15Z",
+      "updated_at": "2026-12-28T22:09:49Z",
       "file_name": "40736654972563-OptiSigns-Pro-ProMax-Player-Troubleshooting-Guide.md"
     },
     "360019588654": {
@@ -2747,7 +2747,7 @@
       "category_name": "Troubleshooting",
       "section_id": 26319441450131,
       "section_name": "OptiSigns Player Software",
-      "updated_at": "2026-12-10T21:10:18Z",
+      "updated_at": "2026-12-28T17:46:51Z",
       "file_name": "360048914673-Edit-Screen-What-Does-Each-Option-Do.md"
     },
     "360051745633": {
@@ -2767,7 +2767,7 @@
       "category_name": "Troubleshooting",
       "section_id": 26319441450131,
       "section_name": "OptiSigns Player Software",
-      "updated_at": "2026-11-25T17:24:23Z",
+      "updated_at": "2026-12-28T22:09:03Z",
       "file_name": "360056090593-OptiSigns-Side-Menu-Options.md"
     },
     "15808407287315": {
@@ -2817,7 +2817,7 @@
       "category_name": "Troubleshooting",
       "section_id": 27458218745235,
       "section_name": "Screens Management",
-      "updated_at": "2026-11-25T17:26:29Z",
+      "updated_at": "2026-12-28T17:09:47Z",
       "file_name": "27458261258387-Move-Screens-or-Devices-from-One-Account-to-Another.md"
     },
     "28598173096723": {
@@ -2829,6 +2829,26 @@
       "section_name": "Screens Management",
       "updated_at": "2026-11-25T17:32:33Z",
       "file_name": "28598173096723-How-To-Create-and-Use-Operational-Schedules-HDMI-CEC-RS-232.md"
+    },
+    "59043702015891": {
+      "title": "Get a New Pairing Code for Your Screen",
+      "url": "https://support.optisigns.com/hc/en-us/articles/59043702015891-Get-a-New-Pairing-Code-for-Your-Screen",
+      "category_id": 26318549123731,
+      "category_name": "Troubleshooting",
+      "section_id": 27458218745235,
+      "section_name": "Screens Management",
+      "updated_at": "2026-12-28T20:24:28Z",
+      "file_name": "59043702015891-Get-a-New-Pairing-Code-for-Your-Screen.md"
+    },
+    "59043718910611": {
+      "title": "Mute a Screen or Change Its Volume",
+      "url": "https://support.optisigns.com/hc/en-us/articles/59043718910611-Mute-a-Screen-or-Change-Its-Volume",
+      "category_id": 26318549123731,
+      "category_name": "Troubleshooting",
+      "section_id": 27458218745235,
+      "section_name": "Screens Management",
+      "updated_at": "2026-12-28T20:16:12Z",
+      "file_name": "59043718910611-Mute-a-Screen-or-Change-Its-Volume.md"
     },
     "27070013297427": {
       "title": "Display Device Info Onscreen",
@@ -2967,7 +2987,7 @@
       "category_name": "Advanced Features",
       "section_id": 4414558217235,
       "section_name": "OptiSigns API",
-      "updated_at": "2026-11-25T18:00:07Z",
+      "updated_at": "2026-12-28T19:53:43Z",
       "file_name": "4414563863827-Get-Started-with-OptiSigns-API.md"
     },
     "4414563797139": {
@@ -2977,7 +2997,7 @@
       "category_name": "Advanced Features",
       "section_id": 4414558217235,
       "section_name": "OptiSigns API",
-      "updated_at": "2026-11-25T17:58:26Z",
+      "updated_at": "2026-12-28T19:53:42Z",
       "file_name": "4414563797139-Generate-Manage-an-OptiSigns-API-Key.md"
     },
     "4414552808467": {
@@ -3157,7 +3177,7 @@
       "category_name": "Advanced Features",
       "section_id": 26319268269203,
       "section_name": "Device Management",
-      "updated_at": "2026-12-07T21:34:27Z",
+      "updated_at": "2026-12-28T22:09:04Z",
       "file_name": "360055486554-Remotely-Control-and-Command-OptiSigns-Devices.md"
     },
     "4403306341523": {
@@ -3207,7 +3227,7 @@
       "category_name": "Advanced Features",
       "section_id": 26319219055891,
       "section_name": "Web Scripting & Secured Dashboard",
-      "updated_at": "2026-12-10T17:55:16Z",
+      "updated_at": "2026-12-28T17:46:24Z",
       "file_name": "360037391854-How-to-Display-Content-From-Websites-That-Require-a-Login.md"
     },
     "19589190970771": {
@@ -3377,7 +3397,7 @@
       "category_name": "Accounts & Security",
       "section_id": 26319191493267,
       "section_name": "Billing & Account Management",
-      "updated_at": "2026-12-07T21:28:22Z",
+      "updated_at": "2026-12-28T17:46:41Z",
       "file_name": "1500000493782-Billing-Changing-Plans-or-Screen-Counts.md"
     },
     "53293393593491": {
@@ -3400,6 +3420,16 @@
       "updated_at": "2026-11-25T17:16:41Z",
       "file_name": "57730354923923-Billing-Purchase-Orders-Invoices-and-Tax-Exemption.md"
     },
+    "59043693139603": {
+      "title": "OptiSigns Plans and Pricing",
+      "url": "https://support.optisigns.com/hc/en-us/articles/59043693139603-OptiSigns-Plans-and-Pricing",
+      "category_id": 26318541299475,
+      "category_name": "Accounts & Security",
+      "section_id": 26319191493267,
+      "section_name": "Billing & Account Management",
+      "updated_at": "2026-12-28T20:08:12Z",
+      "file_name": "59043693139603-OptiSigns-Plans-and-Pricing.md"
+    },
     "4404608957075": {
       "title": "How to Delete Your Account from OptiSigns",
       "url": "https://support.optisigns.com/hc/en-us/articles/4404608957075-How-to-Delete-Your-Account-from-OptiSigns",
@@ -3417,7 +3447,7 @@
       "category_name": "Accounts & Security",
       "section_id": 26319169224851,
       "section_name": "Security & Teams",
-      "updated_at": "2026-11-25T18:02:14Z",
+      "updated_at": "2026-12-28T17:10:52Z",
       "file_name": "4404616314515-How-to-Change-Account-Owners.md"
     },
     "360016990233": {
@@ -3427,7 +3457,7 @@
       "category_name": "Accounts & Security",
       "section_id": 26319169224851,
       "section_name": "Security & Teams",
-      "updated_at": "2026-12-17T20:43:49Z",
+      "updated_at": "2026-12-28T17:03:02Z",
       "file_name": "360016990233-Multi-users-Invite-your-team-members-to-your-account.md"
     },
     "360034883113": {
@@ -3437,7 +3467,7 @@
       "category_name": "Accounts & Security",
       "section_id": 26319169224851,
       "section_name": "Security & Teams",
-      "updated_at": "2026-11-25T17:18:22Z",
+      "updated_at": "2026-12-28T16:27:26Z",
       "file_name": "360034883113-Working-with-Teams-and-Security-Levels.md"
     },
     "360044600474": {
@@ -3457,7 +3487,7 @@
       "category_name": "Accounts & Security",
       "section_id": 26319169224851,
       "section_name": "Security & Teams",
-      "updated_at": "2026-12-18T17:07:20Z",
+      "updated_at": "2026-12-28T17:02:25Z",
       "file_name": "360046356113-Advanced-Security-Managing-User-Roles.md"
     },
     "360061576673": {
@@ -3467,7 +3497,7 @@
       "category_name": "Accounts & Security",
       "section_id": 26319169224851,
       "section_name": "Security & Teams",
-      "updated_at": "2026-12-17T20:43:50Z",
+      "updated_at": "2026-12-28T17:02:24Z",
       "file_name": "360061576673-Advanced-Enforce-SSO-login-for-your-account.md"
     },
     "1500003161182": {
@@ -3529,6 +3559,16 @@
       "section_name": "Security & Teams",
       "updated_at": "2026-11-25T17:17:42Z",
       "file_name": "53216900345875-What-Access-Does-OptiSigns-Have-to-My-Account-and-Devices.md"
+    },
+    "59039625496211": {
+      "title": "Forgot Your Password or Didn't Get the Reset Email",
+      "url": "https://support.optisigns.com/hc/en-us/articles/59039625496211-Forgot-Your-Password-or-Didn-t-Get-the-Reset-Email",
+      "category_id": 26318541299475,
+      "category_name": "Accounts & Security",
+      "section_id": 26319169224851,
+      "section_name": "Security & Teams",
+      "updated_at": "2026-12-28T17:10:52Z",
+      "file_name": "59039625496211-Forgot-Your-Password-or-Didn-t-Get-the-Reset-Email.md"
     },
     "360016253694": {
       "title": "Is there storage limit for my account?",
@@ -3847,7 +3887,7 @@
       "category_name": "How-to / FAQs",
       "section_id": 26318933920019,
       "section_name": "Advanced Topics",
-      "updated_at": "2026-12-04T20:40:10Z",
+      "updated_at": "2026-12-28T22:09:04Z",
       "file_name": "38062664690195-Tagging-in-OptiSigns.md"
     },
     "360016484473": {
@@ -3877,7 +3917,7 @@
       "category_name": "How-to / FAQs",
       "section_id": 360003143773,
       "section_name": "FAQ",
-      "updated_at": "2026-11-25T17:31:29Z",
+      "updated_at": "2026-12-28T17:46:44Z",
       "file_name": "33940834613139-What-Do-I-Get-With-an-OptiSigns-Free-Plan.md"
     },
     "37966066335891": {
@@ -3937,7 +3977,7 @@
       "category_name": "How-to / FAQs",
       "section_id": 26318906819091,
       "section_name": "How To Use Apps",
-      "updated_at": "2026-11-25T18:01:47Z",
+      "updated_at": "2026-12-28T17:46:46Z",
       "file_name": "360016374813-Set-Up-Add-or-Unpair-a-Screen.md"
     },
     "360016375153": {
@@ -3991,5 +4031,5 @@
       "file_name": "25127398699667-How-to-add-a-QR-Code-in-designs-using-OptiSigns-Designer.md"
     }
   },
-  "last_scraped_at": "2026-12-28T04:00:10.750Z"
+  "last_scraped_at": "2026-12-29T05:24:17.739Z"
 }

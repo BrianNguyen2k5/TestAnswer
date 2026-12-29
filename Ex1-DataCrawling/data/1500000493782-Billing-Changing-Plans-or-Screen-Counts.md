@@ -4,7 +4,7 @@ title: "Billing: Changing Plans or Screen Counts"
 url: https://support.optisigns.com/hc/en-us/articles/1500000493782-Billing-Changing-Plans-or-Screen-Counts
 category: "Accounts & Security"
 section: "Billing & Account Management"
-updated_at: 2026-12-07T21:28:22Z
+updated_at: 2026-12-28T17:46:41Z
 ---
 
 # Billing: Changing Plans or Screen Counts

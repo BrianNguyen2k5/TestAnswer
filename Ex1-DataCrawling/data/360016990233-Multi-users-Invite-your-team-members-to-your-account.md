@@ -4,7 +4,7 @@ title: "Multi-users: Invite your team members to your account"
 url: https://support.optisigns.com/hc/en-us/articles/360016990233-Multi-users-Invite-your-team-members-to-your-account
 category: "Accounts & Security"
 section: "Security & Teams"
-updated_at: 2026-12-17T20:43:49Z
+updated_at: 2026-12-28T17:03:02Z
 ---
 
 # Multi-users: Invite your team members to your account
@@ -56,6 +56,16 @@ Your teammate will receive an invitation email looking like below:
 ![](https://support.optisigns.com/hc/article_attachments/360025442233)
 
 They can click on the link to finish the registration process and then can help you with managing your account.
+
+## If a New Team Member Can't Sign In
+
+If you added them with a password, ask them to enter the email or username and the password exactly as you sent them, with no extra spaces. If it still doesn't work, [reset their password](https://support.optisigns.com/hc/en-us/articles/360046356113#ResetPassword) and send them the new one.
+
+If you invited them, ask them to check their spam or junk folder for the invitation email.
+
+If they've signed in before and forgot their password, send them [Forgot Your Password or Didn't Get the Reset Email](https://support.optisigns.com/hc/en-us/articles/59039625496211).
+
+If your account enforces SSO, they need to sign in with your SSO provider, not a password. See [Enforce SSO login for your account](https://support.optisigns.com/hc/en-us/articles/360061576673).
 
 If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 

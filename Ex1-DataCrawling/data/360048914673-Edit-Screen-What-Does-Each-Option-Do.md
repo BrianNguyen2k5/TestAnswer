@@ -4,7 +4,7 @@ title: "Edit Screen: What Does Each Option Do?"
 url: https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-Does-Each-Option-Do
 category: "Troubleshooting"
 section: "OptiSigns Player Software"
-updated_at: 2026-12-10T21:10:18Z
+updated_at: 2026-12-28T17:46:51Z
 ---
 
 # Edit Screen: What Does Each Option Do?

@@ -4,7 +4,7 @@ title: "OptiSigns - Getting Started Guide"
 url: https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide
 category: "Welcome to OptiSigns"
 section: "Getting Started"
-updated_at: 2026-12-08T23:06:48Z
+updated_at: 2026-12-28T17:02:22Z
 ---
 
 # OptiSigns - Getting Started Guide
@@ -126,6 +126,10 @@ Now that your screens are set up and ready to go, here are some guides to take t
 ## Troubleshooting
 
 Here are a few of the more common issues our customers may face when getting started with OptiSigns, and how to solve them.
+
+#### I Can't Log In or Forgot My Password
+
+Click **Forgot Password?** on the login page to get a reset link. If the email doesn't arrive, or your company uses SSO, see [Forgot Your Password or Didn't Get the Reset Email](https://support.optisigns.com/hc/en-us/articles/59039625496211).
 
 #### The Pairing Code Isn't Accepted
 

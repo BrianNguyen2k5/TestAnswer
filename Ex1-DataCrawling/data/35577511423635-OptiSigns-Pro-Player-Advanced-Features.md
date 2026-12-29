@@ -4,7 +4,7 @@ title: "OptiSigns Pro Player Advanced Features"
 url: https://support.optisigns.com/hc/en-us/articles/35577511423635-OptiSigns-Pro-Player-Advanced-Features
 category: "Setup Screens"
 section: "Use OptiSigns Players"
-updated_at: 2026-12-08T23:31:51Z
+updated_at: 2026-12-28T22:09:03Z
 ---
 
 # OptiSigns Pro Player Advanced Features
@@ -33,7 +33,7 @@ The [OptiSigns Pro Digital Signage Player](https://shop.optisigns.com/collection
 
 *   An OptiSigns Gen 3 Pro Player or ProMax Player running version **5.6.33** or later. If you don't see an option described here, update the player first (see [OTA Updates](#OTAUpdates)).
 *   A paired screen that is online, for anything you do from the OptiSigns portal.
-*   For the system terminal: **Enable Remote Command** turned on for your account (see [Open the System Terminal](#OpenTheSystemTerminal)).
+*   For the system terminal: remote commands enabled for your account by our support team, and **Enable Remote Command** turned on (see [Open the System Terminal](#OpenTheSystemTerminal)).
 *   For the Device Log, a USB drive or microSD card. For a factory reset, a USB keyboard.
 
 * * *
@@ -149,7 +149,7 @@ The Pro Player has a system terminal for typing commands on the device. You open
 
 ### Turn On Remote Commands
 
-Remote commands are off by default. Go to [Preferences](https://app.optisigns.com/app/s/preference-settings) and check **Enable Remote Command**. For security, only the account's Super Admin sees this setting.
+Remote commands are off by default. For security reasons, our support team needs to enable them for your account first. To request it, contact [support@optisigns.com](mailto:support@optisigns.com). Once they are enabled, go to [Preferences](https://app.optisigns.com/app/s/preference-settings) and check **Enable Remote Command**. For security, only the account's Super Admin sees this setting.
 
 ![Preferences page with the Enable Remote Command checkbox highlighted](https://support.optisigns.com/hc/article_attachments/58344255605267)
 

@@ -4,7 +4,7 @@ title: "Working with Teams and Security Levels"
 url: https://support.optisigns.com/hc/en-us/articles/360034883113-Working-with-Teams-and-Security-Levels
 category: "Accounts & Security"
 section: "Security & Teams"
-updated_at: 2026-11-25T17:18:22Z
+updated_at: 2026-12-28T16:27:26Z
 ---
 
 # Working with Teams and Security Levels
@@ -66,6 +66,8 @@ Notice the team is created.
 
 You can edit the team any time by clicking the ... menu and select Update Team.  
 There you can change team's Name, # of screens allocation.
+
+The screens you give a team are reserved for that team, even before it pairs them. If you see "You have reached the maximum number of screens" but you have fewer screens paired than your plan allows, look for a team that isn't using all of its screens. Select **Update Team** and lower its **Number of screens limit** to free them up.
 
 ![mceclip4.png](https://support.optisigns.com/hc/article_attachments/360045401853)
 

@@ -4,7 +4,7 @@ title: "What Do I Get With an OptiSigns Free Plan?"
 url: https://support.optisigns.com/hc/en-us/articles/33940834613139-What-Do-I-Get-With-an-OptiSigns-Free-Plan
 category: "How-to / FAQs"
 section: "FAQ"
-updated_at: 2026-11-25T17:31:29Z
+updated_at: 2026-12-28T17:46:44Z
 ---
 
 # What Do I Get With an OptiSigns Free Plan?
