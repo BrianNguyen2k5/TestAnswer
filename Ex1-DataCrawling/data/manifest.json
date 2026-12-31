@@ -447,7 +447,7 @@
       "category_name": "Create & Manage Contents",
       "section_id": 26318828341267,
       "section_name": "Quick Start Guide",
-      "updated_at": "2026-11-25T17:57:49Z",
+      "updated_at": "2026-12-30T21:21:37Z",
       "file_name": "360016247974-How-to-Upload-Manage-Your-Files-Assets.md"
     },
     "29792081890323": {
@@ -1777,7 +1777,7 @@
       "category_name": "Essential Use Cases",
       "section_id": 26499750035603,
       "section_name": "Essential Use Cases",
-      "updated_at": "2026-11-25T17:34:23Z",
+      "updated_at": "2026-12-30T21:36:42Z",
       "file_name": "18988049363859-Push-Contents-to-your-Screens.md"
     },
     "40671590645651": {
@@ -3117,7 +3117,7 @@
       "category_name": "Advanced Features",
       "section_id": 26319329063571,
       "section_name": "Playback Control & Campaign Management",
-      "updated_at": "2026-12-04T14:34:18Z",
+      "updated_at": "2026-12-30T21:39:55Z",
       "file_name": "20062273670163-How-to-Control-and-Schedule-Playlist-Items.md"
     },
     "20879903340947": {
@@ -3569,6 +3569,16 @@
       "section_name": "Security & Teams",
       "updated_at": "2026-12-28T17:10:52Z",
       "file_name": "59039625496211-Forgot-Your-Password-or-Didn-t-Get-the-Reset-Email.md"
+    },
+    "59128338772755": {
+      "title": "Content Approval with Revue",
+      "url": "https://support.optisigns.com/hc/en-us/articles/59128338772755-Content-Approval-with-Revue",
+      "category_id": 26318541299475,
+      "category_name": "Accounts & Security",
+      "section_id": 26319169224851,
+      "section_name": "Security & Teams",
+      "updated_at": "2026-12-30T21:41:27Z",
+      "file_name": "59128338772755-Content-Approval-with-Revue.md"
     },
     "360016253694": {
       "title": "Is there storage limit for my account?",
@@ -4031,5 +4041,5 @@
       "file_name": "25127398699667-How-to-add-a-QR-Code-in-designs-using-OptiSigns-Designer.md"
     }
   },
-  "last_scraped_at": "2026-12-30T04:19:22.370Z"
+  "last_scraped_at": "2026-12-31T04:30:08.441Z"
 }
