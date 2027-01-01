@@ -4,7 +4,7 @@ title: "Remotely Control and Command OptiSigns Devices"
 url: https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices
 category: "Advanced Features"
 section: "Device Management"
-updated_at: 2026-12-28T22:09:04Z
+updated_at: 2026-12-31T17:36:19Z
 ---
 
 # Remotely Control and Command OptiSigns Devices
@@ -25,7 +25,7 @@ updated_at: 2026-12-28T22:09:04Z
 *   [Send Commands to Many Screens at Once](#SendCommandsToManyScreensAtOnce)
 *   [Troubleshooting](#Troubleshooting)
 
-Reboot a screen, take a screenshot of what it's showing, change its Wi-Fi or time zone, or see it live and use it, all from the OptiSigns portal or the OptiSigns Admin app on your phone. You can also send the same command to many screens at once.
+Check, fix and control your screens from the OptiSigns portal or the OptiSigns Admin app on your phone, without standing in front of them.
 
 These remote management tools come preinstalled on OptiSigns players such as the [OptiSigns Android Stick](https://shop.optisigns.com/products/optisigns-android-stick-player-2), Pro and [ProMax](https://shop.optisigns.com/products/optisigns-promax-signage-player), and are available on many other devices too.
 
@@ -76,7 +76,7 @@ Click the camera button, then click **Take screenshot** to confirm.
 
 The screenshot appears in a gallery below the buttons, stamped with the date and time. The gallery keeps several screenshots: use the arrows or the thumbnails to move between them, and click one to enlarge it.
 
-![Gallery below the command buttons showing what the device displays, stamped with the capture time](https://support.optisigns.com/hc/article_attachments/58344287907219)
+![Gallery below the command buttons showing what the device displays, stamped with the capture time](https://support.optisigns.com/hc/article_attachments/59152473160467)
 
 ### Add or Remove Wi-Fi
 
@@ -84,25 +84,25 @@ Click the Wi-Fi button. The **Wi-Fi access points** window lists the networks sa
 
 To add a network, fill in **Wi-Fi SSID**, **Wi-Fi Security Type** and **Wi-Fi Password** below the list, turn on **Hidden** if the network doesn't broadcast its name, and click **Add**.
 
-![Wi-Fi access points window listing saved networks above the form to add one](https://support.optisigns.com/hc/article_attachments/58344243641875)
+![Wi-Fi access points window listing saved networks above the form to add one](https://support.optisigns.com/hc/article_attachments/59152473165715)
 
 ### Set the Time Zone
 
 Click the globe button. In **Set Timezone**, choose the time zone and click **Apply**.
 
-![Set Timezone window with a time zone list, Cancel and Apply](https://support.optisigns.com/hc/article_attachments/58344243645331)
+![Set Timezone window with a time zone list, Cancel and Apply](https://support.optisigns.com/hc/article_attachments/59152473166867)
 
 ### View Device Info
 
 Click the **i** button to see the device's hardware and network details. **Device Info** shows the Wi-Fi network and MAC address, display resolution and refresh rate, memory and storage use, temperature, uptime and time zone. The MAC address is handy when you need to find the device in a network monitoring tool.
 
-![Device Info listing network, display, memory, storage, temperature and uptime](https://support.optisigns.com/hc/article_attachments/58344287912595)
+![Device Info listing network, display, memory, storage, temperature and uptime](https://support.optisigns.com/hc/article_attachments/59152460813075)
 
 ### See the Remote Command History
 
 Click the history button. **Remote Commands History** lists the commands sent to this screen, with their **Status**, **Result** and **Date**.
 
-![Remote Commands History showing a screenshot command with its status, result and date](https://support.optisigns.com/hc/article_attachments/58344243648659)
+![Remote Commands History showing a screenshot command with its status, result and date](https://support.optisigns.com/hc/article_attachments/59152460814227)
 
 ### Use More Commands
 
@@ -114,7 +114,7 @@ Which commands appear depends on the device:
 
 *   **Refresh & Relaunch** - Restart the OptiSigns app without rebooting the device. Useful when the screen is frozen or misbehaving.
 *   **Send HDMI CEC** - Turn the TV on or off with HDMI CEC commands. HDMI CEC must be turned on in the TV's settings.
-*   **Send RS232** - Turn the TV on or off with RS232 commands.
+*   **Send RS232** - Turn the TV on or off with RS232 commands. It appears only once our support team has enabled remote commands for your account (see [Turn On Remote Commands for Your Account](#TurnOnRemoteCommandsForYourAccount)).
 *   **Storage Details** - Show how much of the device's storage is used and free.
 *   **Install OptiSigns Versions** - Install a different version of the OptiSigns app. If you install an older version, disable auto update first, or the device updates itself back to the latest version.
 *   **Disable Auto Update** or **Enable Auto Update** - Stop or restart automatic updates of the OptiSigns app.
@@ -139,7 +139,7 @@ Next to **Remote Control**, click **Activate**, then click **Activate** again to
 
 Activating Remote Control for the first time can take several seconds. A **Remote** button then appears at the start of the button row. Click it to open the remote view of the device and use it with your mouse and keyboard.
 
-![Command button row after activation with the Remote button highlighted](https://support.optisigns.com/hc/article_attachments/58344243654675)
+![Command button row after activation with the Remote button highlighted](https://support.optisigns.com/hc/article_attachments/59152460814739)
 
 ### From Your Phone
 
@@ -164,7 +164,7 @@ If the main viewer can't connect, the app switches to a backup connection on its
 
 **Execute Remote Commands** sends a command or script to one screen, several screens, or every screen with a tag, all at once. Use it for mass provisioning, updates and troubleshooting.
 
-It works on Windows, Linux, Raspberry Pi and macOS players, and on Android devices such as the OptiSigns Android Stick. The devices must run a recent player. The window lists the versions it needs: "Applicable to Win, Linux, Raspberry Pi version 4.3.1, OptiSigns Player 5.17.3 or newer".
+It works on Windows, Linux, Raspberry Pi and macOS players, and on Android devices such as the OptiSigns Android Stick. The devices must run a recent player. To see the versions it needs, point to the info icon next to **Screens** in the window: "Applicable to Win, Linux, Raspberry Pi version 4.3.1, OptiSigns Player 5.17.3 or newer".
 
 ### Turn On Remote Commands for Your Account
 
@@ -172,47 +172,54 @@ Remote command execution is off by default. For security reasons, our support te
 
 Go to [Preferences](https://app.optisigns.com/app/s/preference-settings) and check **Enable Remote Command**.
 
-![Preferences page with the Enable Remote Command checkbox highlighted](https://support.optisigns.com/hc/article_attachments/58344243655315)
+![Preferences page with the Enable Remote Command checkbox highlighted](https://support.optisigns.com/hc/article_attachments/59152460816019)
 
 ### Execute Remote Commands
 
 Go to **Screens**, click the three-dot button and click **Execute Remote Commands**.
 
-![Screens page three-dot menu open with Execute Remote Commands highlighted](https://support.optisigns.com/hc/article_attachments/58344243661459)
+![Screens page three-dot menu open with Execute Remote Commands highlighted](https://support.optisigns.com/hc/article_attachments/59152473173523)
 
 | **NOTE** |
 | --- |
 | **Execute Remote Commands** only appears in this menu once **Enable Remote Command** is on, and only for account owners and admins. |
 
-The **Execute Remote Commands** window has three parts:
-
-*   **Target** - Which devices get the command.
-*   **Command** - The command to run.
-*   **History / Execution status** - The commands you sent and their results.
-
-![Execute Remote Commands window with Target, the Command box and the History / Execution status list](https://support.optisigns.com/hc/article_attachments/58344287925523)
-
 For **Target**, choose one of these:
 
-*   **Screens** - Pick one or more screens by name.
+*   **Screens** - Pick one or more screens by name in the **Screens** box.
 *   **Tags** - Send the command to every device with the tags you choose, for example all screens tagged "Windows" or "Raspberry Pi".
 
-![Execute Remote Commands window with Target set to Tags](https://support.optisigns.com/hc/article_attachments/58344243662227)
+Click the **Command** box. A list opens below it:
 
-In **Command**, type the command and click **Submit**. Write it for the operating system the devices run: for example a Linux shell command for OptiSigns Pro and ProMax players, a Windows command for Windows players, or an Android command for the OptiSigns Android Stick.
-
-You can also pick a built-in command from the dropdown next to the command box. These work whatever the device's operating system is:
-
+*   **Presets** - Built-in commands that work whatever the device's operating system is.
 *   **Refresh & Relaunch** - Works on any device.
 *   **Reboot Device** - Works on most devices, but not on some Android devices.
+*   **Recent** - Commands your account has already sent, so you can send one again.
 
-![Preset commands list open with Refresh and Relaunch and Reboot Device](https://support.optisigns.com/hc/article_attachments/58344243662867)
+Pick a command from the list, or type your own. Write your own for the operating system the devices run: for example a Linux shell command for OptiSigns Pro and ProMax players, a Windows command for Windows players, or an Android command for the OptiSigns Android Stick.
 
-Each command you send appears under **History / Execution status** with its status and result.
+Click **Submit**. The window stays open, so you can follow the command in the list below.
 
-### Stop a Device From Accepting Remote Commands
+### Check the Result of a Command
 
-You can stop a single device from accepting remote commands. On the device, open the OptiSigns side menu, select **Advanced Options** and turn off **Execute Remote Commands**. The device then rejects any remote command.
+Each command you send appears in the list at the bottom of the **Execute Remote Commands** window, with these details:
+
+*   **Status** - Where the command is.
+*   **Submitted** - Sent, waiting for the device.
+*   **Received** - The device has the command.
+*   **Executed** - The device ran the command.
+*   **Failed** - The device couldn't run the command.
+*   **Rejected** - The device is set to reject typed commands.
+*   **Cancelled** - The command was cancelled.
+*   **Device Name** - The screen the command was sent to.
+*   **Command** - The command, with the time it started and finished below it.
+*   **Result** - What the device sent back. It stays empty until the device answers. If the result is long, click **Full result** to read and copy all of it.
+
+### Stop a Device From Running Commands You Type
+
+You can stop a single device from running the commands and scripts people type in the **Command** box. In the OptiSigns app for Windows, macOS or Linux, open the side menu on the device, select **Advanced Options** and turn off **Execute Remote Commands**.
+
+The device then rejects typed commands. Built-in commands, such as **Refresh & Relaunch** and **Reboot Device**, still work.
 
 ![OptiSigns player side menu with Advanced Options open and the Execute Remote Commands switch highlighted](https://support.optisigns.com/hc/article_attachments/58344243663251)
 
@@ -232,7 +239,7 @@ Our support team needs to enable remote commands for your account. To request it
 
 #### "Execute Remote Command Is Disabled"
 
-The device has remote commands turned off. On the device, open **Advanced Options** in the side menu and turn on **Execute Remote Commands**.
+The device is set to reject typed commands. On the device, open **Advanced Options** in the side menu and turn on **Execute Remote Commands**.
 
 #### "Command Rate Limit Exceeded"
 
@@ -266,4 +273,4 @@ Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or con
 *   [How to Use the Mobile App for Remote Control](https://support.optisigns.com/hc/en-us/articles/30304278652563?ref=related)
 *   [Advanced: How to Install & Activate OptiSigns Remote Agent on Windows](https://support.optisigns.com/hc/en-us/articles/360057327693?ref=related)
 *   [How To Create and Use Operational Schedules (HDMI-CEC, RS-232)](https://support.optisigns.com/hc/en-us/articles/28598173096723?ref=related)
-*   [Edit Screen: What does each option do?](https://support.optisigns.com/hc/en-us/articles/360048914673?ref=related)
+*   [Edit Screen: What Does Each Option Do?](https://support.optisigns.com/hc/en-us/articles/360048914673?ref=related)
